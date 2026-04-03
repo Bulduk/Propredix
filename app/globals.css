@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-theme-primary: var(--theme-primary);
+  --color-theme-secondary: var(--theme-secondary);
+  --color-theme-accent: var(--theme-accent);
+  --color-theme-bg-start: var(--theme-bg-start);
+  --color-theme-bg-end: var(--theme-bg-end);
+}
+
+:root {
+  /* Default: Purple / Blue */
+  --theme-primary: #8b5cf6;
+  --theme-secondary: #3b82f6;
+  --theme-accent: #c084fc;
+  --theme-bg-start: #0f172a;
+  --theme-bg-end: #020617;
+}
+
+.theme-green {
+  /* Green / Teal */
+  --theme-primary: #10b981;
+  --theme-secondary: #14b8a6;
+  --theme-accent: #34d399;
+  --theme-bg-start: #064e3b;
+  --theme-bg-end: #022c22;
+}
+
+.theme-orange {
+  /* Orange / Red */
+  --theme-primary: #f97316;
+  --theme-secondary: #ef4444;
+  --theme-accent: #fb923c;
+  --theme-bg-start: #451a03;
+  --theme-bg-end: #2a0a00;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
